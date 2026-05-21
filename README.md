@@ -29,7 +29,7 @@ Variaveis principais:
 
 ```env
 PORT=3000
-REDIS_URL=redis://localhost:6379
+REDIS_URL=redis://localhost:6380
 META_API_URL=https://jsonplaceholder.typicode.com/posts/1
 HTTP_TIMEOUT_MS=5000
 IDEMPOTENCY_TTL_SECONDS=3600
